@@ -1,0 +1,6 @@
+{
+  "name": "Drainage Sensor & Regional Flood Alert Network",
+  "description": "Real-time regional drainage sensor receiver monitoring water level and soil deposition, with live weather data API integration, 24-48h runoff forecasting, interactive Google Maps, early neighbor flood alerts, and historical telemetry data visualization.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
